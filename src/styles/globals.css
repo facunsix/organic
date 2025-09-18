@@ -1,0 +1,238 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  /* Paleta de colores Organic Store basada en #94BBB4 */
+  --organic-primary: #94BBB4;
+  --organic-primary-light: #B8D4CE;
+  --organic-primary-dark: #729F96;
+  --organic-secondary: #A8C7BF;
+  --organic-accent: #E8F2F0;
+  --organic-neutral: #F5F8F7;
+  
+  --background: var(--organic-neutral);
+  --foreground: #2D3B37;
+  --card: rgba(255, 255, 255, 0.8);
+  --card-foreground: #2D3B37;
+  --popover: rgba(255, 255, 255, 0.95);
+  --popover-foreground: #2D3B37;
+  --primary: var(--organic-primary);
+  --primary-foreground: #ffffff;
+  --secondary: var(--organic-secondary);
+  --secondary-foreground: #2D3B37;
+  --muted: var(--organic-accent);
+  --muted-foreground: #5A6B66;
+  --accent: var(--organic-accent);
+  --accent-foreground: #2D3B37;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(148, 187, 180, 0.3);
+  --input: transparent;
+  --input-background: rgba(255, 255, 255, 0.7);
+  --switch-background: var(--organic-secondary);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--organic-primary);
+  --chart-1: var(--organic-primary);
+  --chart-2: var(--organic-secondary);
+  --chart-3: var(--organic-primary-dark);
+  --chart-4: var(--organic-primary-light);
+  --chart-5: var(--organic-accent);
+  --radius: 0.75rem;
+  --sidebar: rgba(248, 251, 250, 0.9);
+  --sidebar-foreground: #2D3B37;
+  --sidebar-primary: var(--organic-primary);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--organic-accent);
+  --sidebar-accent-foreground: #2D3B37;
+  --sidebar-border: rgba(148, 187, 180, 0.2);
+  --sidebar-ring: var(--organic-primary);
+}
+
+.dark {
+  --background: #1A2522;
+  --foreground: #E8F2F0;
+  --card: rgba(45, 59, 55, 0.8);
+  --card-foreground: #E8F2F0;
+  --popover: rgba(26, 37, 34, 0.95);
+  --popover-foreground: #E8F2F0;
+  --primary: var(--organic-primary-light);
+  --primary-foreground: #1A2522;
+  --secondary: var(--organic-primary-dark);
+  --secondary-foreground: #E8F2F0;
+  --muted: rgba(114, 159, 150, 0.3);
+  --muted-foreground: #A8C7BF;
+  --accent: rgba(148, 187, 180, 0.2);
+  --accent-foreground: #E8F2F0;
+  --destructive: #ff6b6b;
+  --destructive-foreground: #ffffff;
+  --border: rgba(148, 187, 180, 0.3);
+  --input: rgba(45, 59, 55, 0.5);
+  --ring: var(--organic-primary-light);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: var(--organic-primary-light);
+  --chart-2: var(--organic-secondary);
+  --chart-3: var(--organic-primary);
+  --chart-4: var(--organic-primary-dark);
+  --chart-5: var(--organic-accent);
+  --sidebar: rgba(26, 37, 34, 0.9);
+  --sidebar-foreground: #E8F2F0;
+  --sidebar-primary: var(--organic-primary-light);
+  --sidebar-primary-foreground: #1A2522;
+  --sidebar-accent: rgba(148, 187, 180, 0.2);
+  --sidebar-accent-foreground: #E8F2F0;
+  --sidebar-border: rgba(148, 187, 180, 0.2);
+  --sidebar-ring: var(--organic-primary-light);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: linear-gradient(135deg, var(--organic-neutral) 0%, var(--organic-accent) 100%);
+    min-height: 100vh;
+  }
+
+  /* Efecto glassmorphism */
+  .glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(148, 187, 180, 0.1);
+  }
+
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 12px 40px 0 rgba(148, 187, 180, 0.15);
+  }
+
+  /* Asegurar que el mapa Leaflet no se superponga con elementos sticky */
+  .leaflet-container {
+    z-index: 1 !important;
+  }
+
+  .leaflet-control-container {
+    z-index: 2 !important;
+  }
+
+  /* Asegurar que elementos sticky tengan z-index superior */
+  header[class*="sticky"] {
+    z-index: 50 !important;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
